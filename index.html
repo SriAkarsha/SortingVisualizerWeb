@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorting Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Sorting Visualizer</h1>
+
+        <div class="input-group">
+            <label>Array Size:</label>
+            <input type="number" id="arraySize" min="1" placeholder="Enter size">
+        </div>
+        <div class="input-group">
+            <label>Array Elements (comma separated):</label>
+            <input type="text" id="arrayElements" placeholder="e.g. 5,3,8,1">
+        </div>
+
+        <div class="buttons">
+            <button onclick="generateArray()">Generate Array</button>
+        </div>
+
+        <div class="algorithms">
+            <button onclick="bubbleSort()">Bubble Sort</button>
+            <button onclick="selectionSort()">Selection Sort</button>
+            <button onclick="insertionSort()">Insertion Sort</button>
+            <button onclick="mergeSortWrapper()">Merge Sort</button>
+            <button onclick="quickSortWrapper()">Quick Sort</button>
+        </div>
+
+        <div id="arrayContainer" class="array-container"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
